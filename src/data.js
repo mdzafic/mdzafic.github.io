@@ -4,12 +4,12 @@ export const profile = {
   role: "Software Engineer",
   headline: "Hi, I'm Muhamed Džafić",
   intro:
-    "Computer Science and Informatics graduate (BSc) and MSc student at the Faculty of Electrical Engineering Sarajevo. I build full-stack applications in C#/.NET and Node.js, and I also test what I build, with automated UI and API tests and a focus on security. I like problems where engineering, quality and AI come together.",
+    "Computer Science and Informatics graduate (BSc) and MSc student at the Faculty of Electrical Engineering Sarajevo. I build full-stack applications in C#/.NET and Node.js, covered by automated tests, and I develop machine learning models in Python, with a focus on deep learning, time series and signal processing. I like problems where solid engineering and AI come together.",
   location: "Sarajevo, Bosnia and Herzegovina",
   github: "https://github.com/mdzafic",
   linkedin: "https://linkedin.com/in/muhamed-dzafic",
   email: "mdzafic1@etf.unsa.ba",
-  available: "Open to software engineering & QA internships and junior roles",
+  available: "Open to software & AI/ML internships and junior roles",
 };
 
 
@@ -341,7 +341,7 @@ export const projects = [
       },
     ],
     stack: ["Python", "TensorFlow/Keras", "librosa", "NumPy", "scikit-learn", "Pillow", "Matplotlib"],
-    repo: "https://github.com/mdzafic/Klasifikacija-muzickih-zanrova-pomocu-digitalne-obrade-signala",
+    repo: "https://github.com/mdzafic/music-genre-classification-cnn",
     demo: "",
     tint: "bg-rose-50",
   },
